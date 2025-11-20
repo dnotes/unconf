@@ -9,11 +9,12 @@ export default defineProject({
 				['chromium', 'firefox', 'webkit'],
 				['mobile', 'tablet', 'desktop', 'widescreen']
 			],
+			stepTimeout: 5000,
 			worldConfig: {
 				port: 5173,
 				slowMo: 100,
 				defaultBrowserSize: 'mobile',
-				stepTimeout: 2000,
+				stepTimeout: 1000,
 				screenshotOptions: {
 					mask: ['img'],
 					maskColor: 'violet'
