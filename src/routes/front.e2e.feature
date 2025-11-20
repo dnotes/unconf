@@ -5,4 +5,4 @@ Feature: Front page
 
 	Scenario: Viewing the front page
 		Given I visit "/"
-		Then I should see "Welcome to SvelteKit"
+		Then I should see a "Send link" button
